@@ -1,0 +1,22 @@
+.footer {
+  background-color: #000;
+  color: white;
+  display: flex;
+  justify-content: space-around;
+  padding: 2rem 1rem;
+  margin-top: 2rem;
+}
+
+.footer h3 {
+  color: #ff1493;
+}
+
+.footer p,
+.footer a {
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+.footer a:hover {
+  color: #ff1493;
+}
